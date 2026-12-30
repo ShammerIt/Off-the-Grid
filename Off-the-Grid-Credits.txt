@@ -1,0 +1,13 @@
+Map locations
+Area centers and search areas were adapted from GTA VI Landmarks Data
+by gtadb.org and contributors. Locations were abbreviated, rounded or
+adjusted for gameplay. The source data is licensed under CC BY 4.0.
+https://map.gtadb.org
+https://creativecommons.org/licenses/by/4.0/
+
+Phone rendering
+Thanks to dazacode/phone-kit, vise-trailer and Palmshift for documenting
+the VISE phone screen format. Thanks to the VISE project and contributors.
+
+The Crazy Al's location list also used the Kerosene locations catalog
+as a reference for the landmarks. Kerosene is not included.

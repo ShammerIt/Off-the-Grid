@@ -1,0 +1,36 @@
+OFF THE GRID 1.1.1 | INSTALLATION
+
+Requirements
+
+Use single-player with a compatible runner, VISE, the Luau loader and the standard VISE scripts/lib modules. This build was developed on game version 1.0.2.1 with VISE 1.2.0. The game, runner and VISE are separate downloads. Fishing Leonida is optional.
+
+VISE releases
+https://github.com/letilav0/VISE/releases
+
+Install or update
+
+1. Make a separate story save. Close the game and back up your current scripts and plugins folders.
+
+2. Extract Off-the-Grid-v1.1.1-Full.zip to a temporary folder. Open the runner folder that contains vise_core.dll, scripts and plugins.
+
+3. Merge the extracted scripts and plugins folders into that runner folder. Keep their subfolders intact. Replace matching Off the Grid files when upgrading. If you used Rolling Home, move its old scripts and plugins outside the loading folders first. Keep one copy of each plugin.
+
+4. Check the folder layout. You should see scripts/off_the_grid.luau, scripts/lib/off_the_grid_cookout.luau and scripts/lib/shared/phone_handset.luau. The three files off_the_grid_native_wardrobe.asi, off_the_grid_pantry.asi and off_the_grid_tent.asi belong directly in plugins. Avoid nested scripts/scripts or plugins/plugins folders.
+
+5. Launch the game and enter free roam. Open Crazy Al's RV's on the phone. If the app is missing, check the folder layout and look in vise.log for the Off the Grid scripts and any loading errors.
+
+Your first trip
+
+- Buy a camper through Crazy Al's, then use My purchases to route to pickup. Claim a motorhome from the driver's seat. Hitch a trailer to claim it or use Claim beside trailer where offered.
+- For tent camping, face a supported tent display near the fishing gear and buy the $250 Camp Kit. Open Crazy Al's > Backcountry > Open Camp Kit. Close the phone and stand still outdoors with empty hands.
+- If the wheel entry is missing, select Add Camp Kit to wheel once. Close the phone, hold L1 and cycle the lower-right equipment slot with L2/R2. The phone menu also works on its own.
+- At the tent, press Triangle for sleep, tap Square for storage or hold Square to pack up. Pack standalone equipment before starting a full campsite.
+- Hold Square or press K to pick up an empty kayak. At a parked vehicle use D-pad Right for the roof or D-pad Left at a compatible tailgate for the truck bed. After unloading, hold Square at open water to launch. Step away from the kayak to freshen up.
+
+Upgrading from 1.1.0
+
+The shoreline fix needs both off_the_grid_kayak.luau and off_the_grid_rear.luau. The full archive includes both. The experimental kayak_rod_test.luau is separate and should be removed if you tested it.
+
+Uninstall
+
+Pack up your gear and close the game. Use Off-the-Grid-v1.1.1-Full-manifest.txt to identify the installed files. Remove only the mod's own files and restore any files you replaced from your backup. Keep scripts/lib/shared/phone_handset.luau if Fishing Leonida or another mod still uses it. Leave the standard VISE libraries in place. For a clean rollback, load your pre-install story save.
